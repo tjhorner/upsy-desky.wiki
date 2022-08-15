@@ -27,3 +27,5 @@ If you don't use Home Assistant, you can still control your desk from the built-
 Once your Upsy Desky has been integrated with Home Assistant, you can unplug the USB-C cable — the desk itself will provide power. Connect your Upsy Desky to your desk's control box using an RJ45 cable (it doesn't matter which jack you use), then after a minute or so check Home Assistant to see if you are able to control it properly. At this point you can also optionally connect the stock keypad to the open RJ45 jack on the Upsy Desky so you can use that as well.
 
 At this point you can finalize the installation by sticking the Upsy Desky on the underside of your desk using the provided mounting adhesive (if you purchased an enclosure).
+
+For further customization options, see [[ESPHome Config]]. If you are having trouble with any of these steps, see [[Troubleshooting]].
