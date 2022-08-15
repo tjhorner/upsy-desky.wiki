@@ -12,6 +12,8 @@ TK link for stock firmware
 
 # Step 2: Connect to Wi-Fi
 
+If you flashed via the web, you can configure your Wi-Fi details from the same page after flashing. Otherwise, follow the steps below.
+
 Once the stock firmware is flashed and your Upsy Desky is plugged into power (via USB-C), you should see a Wi-Fi network starting with `upsy-desky` nearby. Connect to it with your phone or laptop (the password is `hunter2hunter2`); the captive portal page should automatically appear but if it doesn't, you can go to `http://192.168.4.1` in your browser. If it still doesn't appear, make sure you are connected to the Upsy Desky's network.
 
 Follow the instructions on this page to connect it to your Wi-Fi network.
