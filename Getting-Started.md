@@ -8,7 +8,7 @@ Stock firmware binaries are provided for different desk brands — it's a pre-bu
 
 Whichever method you choose, you'll need to connect a USB-C cable from your computer to the Upsy Desky, then flash it.
 
-TK link for stock firmware
+[Flash Stock Firmware](https://shop.horner.tj/things/upsy-desky/setup/stock)
 
 # Step 2: Connect to Wi-Fi
 
