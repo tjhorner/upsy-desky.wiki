@@ -2,7 +2,7 @@ This page will guide you through setting up your new Upsy Desky with your home a
 
 # Step 1: Flash the Firmware
 
-The boards do not come with firmware flashed since some desks communicate differently, and you'll need the correct firmware for the desk you have. There are a few different ways to do this, but we'll go over the quickest.
+Your Upsy Desky does not come with firmware flashed since some desks communicate differently, and you'll need the correct firmware for the desk you have. There are a few different ways to do this, but we'll go over the quickest.
 
 Stock firmware binaries are provided for different desk brands — it's a pre-built ESPHome config with many useful components like a captive portal, native API, and the standing desk component already configured to your specific desk. If you have Chrome (or a Chromium-based browser) you can flash the stock firmware directly from the web. Otherwise, you will need to download the binary yourself and flash using something like Tasmotizer or esptool.
 
