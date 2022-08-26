@@ -25,3 +25,13 @@ See [Number](https://esphome.io/web-api/index.html#number)
 ```
 POST /number/target_desk_height/set?value=the_value_to_set
 ```
+
+## Set Desk Preset
+
+See [Button](https://esphome.io/web-api/index.html#button)
+
+Replace `{n}` with a preset number 1-4.
+
+```
+POST /button/desk_preset_{n}/press
+```
