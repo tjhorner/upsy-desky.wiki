@@ -14,7 +14,7 @@ Whichever method you choose, you'll need to connect a USB-C cable from your comp
 
 # Step 2: Connect to Wi-Fi
 
-> TL;DR: Connect to the `upsy-desky-XXXXXX` network (password: `hunter2hunter2`), enter WiFi credentials in captive portal prompt.
+> TL;DR: Connect to the `upsy-desky-XXXXXX` network (password: `hunter2hunter2`), enter Wi-Fi credentials in captive portal prompt.
 
 If you flashed via the web, you can configure your Wi-Fi details from the same page after flashing. Otherwise, follow the steps below.
 
