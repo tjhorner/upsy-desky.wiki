@@ -32,7 +32,7 @@ At this point you can finalize the installation by sticking the Upsy Desky on th
 
 For further customization options, see [[ESPHome Config]]. If you are having trouble with any of these steps, see [[Troubleshooting]].
 
-# Step 5 (optional): Print Enclosure
+# Step 5: Print Enclosure (if you need to)
 
 If you didn't order a 3D-printed enclosure with your Upsy Desky, you can print your own. If you ordered from my Tindie shop, I have included the necessary mounting hardware for the PCB, but if you didn't, you will need:
 
