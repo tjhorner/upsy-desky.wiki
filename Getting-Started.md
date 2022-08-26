@@ -36,7 +36,7 @@ For further customization options, see [[ESPHome Config]]. If you are having tro
 
 If you didn't order a 3D-printed enclosure with your Upsy Desky, you can print your own. If you ordered from my Tindie shop, I have included the necessary mounting hardware for the PCB, but if you didn't, you will need:
 
-- 2 M3x4mm screws
-- 1 M2x4mm screw
+- 2 M3x4mm machine screws
+- 1 M2x4mm machine screw
 
 The necessary STL files are available from this GitHub repo, under [the enclosure directory](https://github.com/tjhorner/upsy-desky/tree/master/enclosure). Once printed, place the PCB in the case (it's a tight fit), screw it in, then snap the top on.
