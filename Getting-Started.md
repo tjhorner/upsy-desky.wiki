@@ -28,7 +28,7 @@ Follow the instructions on this page to connect it to your Wi-Fi network.
 
 Once connected to your network, Home Assistant should automatically pick the device up and offer to add it. If it doesn't, make sure it's properly connected to Wi-Fi. Check your router's settings to get its IP and add an ESPHome integration to Home Assistant manually, if you need to.
 
-If you don't use Home Assistant, you can still control your desk from the built-in web UI by navigating to its IP address or hostname in your browser. ESPHome also offers support for several common protocols such as [MQTT](https://esphome.io/components/mqtt.html), so you can use it with any system that supports those. Check [the ESPHome documentation](https://esphome.io/#core-components) for more information on what it supports. (TIL it supports CAN BUS? lol)
+If you don't use Home Assistant, you can still control your desk from the built-in web UI by navigating to its IP address or hostname in your browser. ESPHome also offers support for several common protocols such as [MQTT](https://esphome.io/components/mqtt.html), so you can use it with any system that supports those. Check [the ESPHome documentation](https://esphome.io/#core-components) for more information on what it supports. (TIL it supports CAN bus? lol)
 
 # Step 4: Connect to Desk
 
