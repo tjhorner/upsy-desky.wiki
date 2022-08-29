@@ -4,9 +4,9 @@ This page will guide you through setting up your new Upsy Desky with your home a
 
 > TL;DR: Flash the firmware [here](https://shop.horner.tj/things/upsy-desky/setup/stock).
 
-Your Upsy Desky does not come with firmware flashed since some desks communicate differently, and you'll need the correct firmware for the desk you have. There are a few different ways to do this, but we'll go over the quickest.
+Your Upsy Desky does not come with firmware flashed, so you will need to do it yourself. There are a few different ways to do this, but we'll go over the quickest.
 
-Stock firmware binaries are provided for different desk brands — it's a pre-built ESPHome config with many useful components like a captive portal, native API, and the standing desk component already configured to your specific desk. If you have Chrome (or a Chromium-based browser) you can flash the stock firmware directly from the web. Otherwise, you will need to download the binary yourself and flash using something like Tasmotizer or esptool.
+The stock firmware is an ESPHome config with many useful components like a captive portal, native API, and the standing desk component. If you have Chrome (or a Chromium-based browser) you can flash the stock firmware directly from the web. Otherwise, you will need to download the binary yourself and flash using something like Tasmotizer or esptool.
 
 Whichever method you choose, you'll need to connect a USB-C cable from your computer to the Upsy Desky, then flash it.
 
@@ -30,15 +30,21 @@ Once connected to your network, Home Assistant should automatically pick the dev
 
 If you don't use Home Assistant, you can still control your desk from the built-in web UI by navigating to its IP address or hostname in your browser. ESPHome also offers support for several common protocols such as [MQTT](https://esphome.io/components/mqtt.html), so you can use it with any system that supports those. Check [the ESPHome documentation](https://esphome.io/#core-components) for more information on what it supports. (TIL it supports CAN bus? lol)
 
-# Step 4: Connect to Desk
+# Step 4: Configure
+
+> TL;DR: See [[Configuration]].
+
+Once connected to Home Assistant, you can see the configuration options in the Home Assistant frontend and tailor them to your needs. See [[Configuration]] for details on what each option does. You will likely need to change them for your specific desk.
+
+# Step 5: Connect to Desk
 
 > TL;DR: Plug one RJ45 jack into the control box, and the other into the keypad. Doesn't matter which one is which. Test to see if it works in Home Assistant.
 
 Once your Upsy Desky has been integrated with Home Assistant, you can unplug the USB-C cable — the desk itself will provide power. Connect your Upsy Desky to your desk's control box using an RJ45 cable (it doesn't matter which jack you use), then after a minute or so check Home Assistant to see if you are able to control it properly. At this point you can also optionally connect the stock keypad to the open RJ45 jack on the Upsy Desky so you can use that as well.
 
-For further customization options, see [[ESPHome Config]]. If you are having trouble with any of these steps, see [[Troubleshooting]].
+If you are having trouble with any of these steps, see [[Troubleshooting]].
 
-# Step 5: Print Enclosure (if you need to)
+# Step 6: Print Enclosure (if you need to)
 
 If you didn't order a 3D-printed enclosure with your Upsy Desky, you can print your own. If you ordered from my Tindie shop, I have included the necessary mounting hardware for the PCB, but if you didn't, you will need:
 
