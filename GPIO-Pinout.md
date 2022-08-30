@@ -10,3 +10,5 @@ For convenience, here is what each pin on the RJ45 jacks maps to on the ESP32's 
 | 6        | 19        |
 | 7        | 21        |
 | 8        | 22        |
+
+Additionally, there is an LED on GPIO23.
