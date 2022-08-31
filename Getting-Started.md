@@ -1,5 +1,7 @@
 This page will guide you through setting up your new Upsy Desky with your home automation system and your standing desk. It should take 5-10 minutes, but probably less.
 
+**Do you have a kit?** You will need to solder the RJ45 jacks in place. They come snapped in for your convenience.
+
 # Step 1: Connect to Wi-Fi
 
 > TL;DR: Connect to the `upsy-desky-XXXXXX` network (password: `hunter2hunter2`), enter Wi-Fi credentials in captive portal prompt.
