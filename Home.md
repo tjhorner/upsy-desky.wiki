@@ -1,1 +1,1 @@
-Welcome to the upsy-desky wiki!
+Welcome to the upsy-desky wiki! If you have just received yours, you may want to check out [[Getting Started]].
