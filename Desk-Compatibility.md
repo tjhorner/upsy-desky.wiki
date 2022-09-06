@@ -13,6 +13,7 @@ Support is being investigated for these desk control boxes. There may be an adap
 - LogicData Compact ([#4](https://github.com/tjhorner/upsy-desky/issues/4))
 - WN17CM2, WN17CM3 (Monoprice) ([#8](https://github.com/tjhorner/upsy-desky/issues/8))
 - Geekdesk ([#7](https://github.com/tjhorner/upsy-desky/issues/7))
+- LINAK (IKEA) ([#3](https://github.com/tjhorner/upsy-desky/issues/3))
 
 ## Verifying a New Desk
 
