@@ -10,4 +10,4 @@ You may need to specify the correct decoder variant to use in the [[Configuratio
 2. Move your desk up/down with the keypad
 3. Check if it's working
 
-If none of the decoders work, then your desk may use a protocol that is thus-far undiscovered. Please open an issue on this repository describing the model of desk you are using, and I will work with you to add support.
+If none of the decoders work, then your desk may use a protocol that is thus-far undiscovered. Please email support@tjhorner.dev and I will work with you to add support for your desk.
