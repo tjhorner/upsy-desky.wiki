@@ -1,6 +1,6 @@
 ## I don't see the Wi-Fi network during setup
 
-If you don't see a Wi-Fi network starting with `upsy-desky` while the unit is powered, the best thing to try is re-flashing the firmware. If you have a Chromium-based browser, you can do it directly from the web without any downloads. [Flash it here](https://shop.horner.tj/things/upsy-desky/setup/stock), and see if the issue persists. If it does, please open an issue.
+If you don't see a Wi-Fi network starting with `upsy-desky` while the unit is powered, the best thing to try is re-flashing the firmware. If you have a Chromium-based browser, you can do it directly from the web without any downloads. [Flash it here](https://shop.horner.tj/things/upsy-desky/setup/stock), and see if the issue persists. If it does, please email me at support@tjhorner.dev with any info you can provide.
 
 ## The desk height is not being reported properly
 
