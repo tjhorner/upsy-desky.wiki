@@ -9,13 +9,7 @@ Support outside of these models is not guaranteed, but contributions are welcome
 
 ## Investigating
 
-Support is being investigated for these desk control boxes. There may be an adapter cable or special firmware changes required:
-
-- Autonomous Desk ([#6](https://github.com/tjhorner/upsy-desky/issues/6))
-- LogicData Compact ([#4](https://github.com/tjhorner/upsy-desky/issues/4))
-- WN17CM2, WN17CM3 (Monoprice) ([#8](https://github.com/tjhorner/upsy-desky/issues/8))
-- Geekdesk ([#7](https://github.com/tjhorner/upsy-desky/issues/7))
-- LINAK (IKEA) ([#3](https://github.com/tjhorner/upsy-desky/issues/3))
+Please see [this board](https://github.com/users/tjhorner/projects/2/views/1) for the roadmap of desks that I plan to support, and their current status.
 
 ## Verifying a New Desk
 
