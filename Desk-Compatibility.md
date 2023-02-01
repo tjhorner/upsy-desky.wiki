@@ -4,7 +4,7 @@ These desk control boxes are verified to be compatible with the Upsy Desky:
 
 - FRM053-2 (Uplift v2)
 - FULLYCB2C-A (Fully Jarvis)
-- FULLYCB3-A (Fully Jarvis)
+- FULLYCB3-A (Fully Jarvis, using the `uplift` decoder)
 
 Support outside of these models is not guaranteed, but contributions are welcome if you wish to add support for your own! See the [[Reverse Engineering Guide]] for more detailed instructions on how to do so.
 
