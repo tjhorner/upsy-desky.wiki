@@ -149,3 +149,5 @@ bool UpliftDecoder::put(uint8_t b) {
   return false;
 }
 ```
+
+Using this method, you should be able to write a decoder for your desk's protocol. You can reference the source code for the existing decoders in [this repo](https://github.com/tjhorner/esphome-standing-desk/tree/master/components/standing_desk_height), which you may find helpful.
