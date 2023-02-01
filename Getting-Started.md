@@ -4,11 +4,21 @@ This page will guide you through setting up your new Upsy Desky with your home a
 
 # Step 1: Connect to Wi-Fi
 
+Use one of the two below methods to connect your Upsy Desky to Wi-Fi.
+
+## Via Captive Portal
+
 > TL;DR: Connect to the `upsy-desky-XXXXXX` network (password: `hunter2hunter2`), enter Wi-Fi credentials in captive portal prompt.
 
 Plug your Upsy Desky into power, and you should see a Wi-Fi network starting with `upsy-desky` nearby. Connect to it with your phone or laptop (the password is `hunter2hunter2`); the captive portal page should automatically appear but if it doesn't, you can go to `http://192.168.4.1` in your browser. If it still doesn't appear, make sure you are connected to the Upsy Desky's network.
 
 Follow the instructions on this page to connect it to your Wi-Fi network.
+
+## Via USB
+
+> TL;DR: Connect to computer, use [ESPHome Web](https://web.esphome.io/) to provision.
+
+You can also connect your Upsy Desky to Wi-Fi by plugging it in to your computer via USB. First, plug it in to your computer with a USB-C cable, then head to the [ESPHome Web](https://web.esphome.io/) tool. Connect your Upsy Desky, press the kebab menu (three dots), and Configure Wi-Fi. Select your Wi-Fi network from there, enter credentials, and it should connect.
 
 # Step 2: Connect to Home Assistant
 
